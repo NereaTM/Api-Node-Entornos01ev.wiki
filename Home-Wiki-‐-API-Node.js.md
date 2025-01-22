@@ -1,5 +1,3 @@
-Wiki ‐ API Node.js
-
 ## Departamentos
 
 ### 1. **GET /departamentos**
